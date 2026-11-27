@@ -103,10 +103,11 @@ export default function Hero() {
           transition={{ duration: 0.5, delay: 0.6 }}
           className="mt-7 max-w-2xl font-sans text-base leading-relaxed text-muted sm:text-lg"
         >
-          Software engineer based in Thessaloniki, Greece, working on
-          Deloitte&apos;s Engineering, AI &amp; Data team. I build backend services
-          for banking and insurance with Java, Spring Boot, Kotlin, and Quarkus,
-          and develop Python tools powered by self-hosted LLMs.
+          I&apos;m a software engineer based in Thessaloniki, Greece. At Deloitte,
+          I build backend services for banking and insurance with Java, Spring
+          Boot, Kotlin, and Quarkus. I use Python and self-hosted AI models to
+          make older codebases easier to understand and modernize. I also build
+          full-stack web apps with React, Next.js, and PostgreSQL.
         </motion.p>
 
         <div className="mt-8 flex flex-wrap gap-2">

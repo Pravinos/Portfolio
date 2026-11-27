@@ -13,24 +13,21 @@ Football:
 - Extra: Thomas playes casual football with friends and attends PAOK FC matches.
 
 Anime:
-- Favorites: Attack on Titan, Demon Slayer, Solo Leveling, Jujutsu Kaisen
-- Fvourite character: Eren Yeager
-- Currently watching: Chainsaw Man
+- Favorites: Attack on Titan, Demon Slayer, Jujutsu Kaisen
+- Favourite character: Yuta Okkotsu
 
 TV series:
-- Favorites: Game of Thrones, Breaking Bad, The Office, Big Bang Theory, Rick and Morty
-- Currently watching: From
+- Favorites: Game of Thrones, Breaking Bad, The Office, Big Bang Theory, Rick and Morty, Family Guy
 
 Movies:
 - Favorites: Lord of the Rings Trilogy, Interstellar, Dune Movies
 
 Video games:
-- Favorites: Fifa, League of Legends, PUBG, Clair Obscur: Expedition 33, Hades
-- Most played game: Fifa 
+- Favorites: Fifa, League of Legends, PUBG, Claire Obscure: Expedition 33, Hades and Pokemon
 
 Music:
-- Favorite artists or genres: Rap, RnB
-- Fvourite artist: Drake 
+- Favorite artists or genres: Rap, RnB. Hip Hop
+- Favourite artist: Drake 
 
 Collectibles:
 - Thomas is a collector, Legos, Funko Pops and figures from various anime, TV shows, and movies
