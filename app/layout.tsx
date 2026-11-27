@@ -6,18 +6,22 @@ import KeyboardShortcuts from "@/components/KeyboardShortcuts";
 import StatusBar from "@/components/StatusBar";
 import "./globals.css";
 
+const siteDescription =
+  "Software engineer in Thessaloniki, Greece. Builds banking and insurance backend services and Python tools powered by self-hosted LLMs.";
+
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   applicationName: "Pravinos Thomas Portfolio",
   title: "Pravinos Thomas | Software Engineer",
-  description:
-    "Software engineer based in Thessaloniki, Greece. Backend, AI tooling, and full-stack development with Java, Python, Spring Boot, and React.",
+  description: siteDescription,
   keywords: [
     "software engineer",
     "backend",
     "AI",
     "LLM",
     "Spring Boot",
+    "Kotlin",
+    "Quarkus",
     "FastAPI",
     "Python",
     "Java",
@@ -34,8 +38,7 @@ export const metadata: Metadata = {
     locale: "en_GB",
     url: siteUrl,
     title: "Pravinos Thomas | Software Engineer",
-    description:
-      "Software engineer based in Thessaloniki, Greece. Backend, AI tooling, and full-stack development with Java, Python, Spring Boot, and React.",
+    description: siteDescription,
     siteName: "Pravinos Thomas",
     images: [
       {
@@ -49,8 +52,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Pravinos Thomas | Software Engineer",
-    description:
-      "Software engineer based in Thessaloniki, Greece. Backend, AI tooling, and full-stack development with Java, Python, Spring Boot, and React.",
+    description: siteDescription,
     images: ["/og-image.png"],
   },
   robots: {
@@ -96,6 +98,8 @@ export default function RootLayout({
           "Java",
           "Python",
           "Spring Boot",
+          "Kotlin",
+          "Quarkus",
           "Next.js",
           "TypeScript",
           "LLM applications",

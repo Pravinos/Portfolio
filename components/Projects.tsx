@@ -1,11 +1,9 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { useEffect, useState } from "react";
 import { TypingHeader } from "@/components/TypingHeader";
 import { ExternalLinkArrow } from "@/components/ExternalLinkArrow";
 import { trackEvent } from "@/lib/analytics";
-import { PORTFOLIO_EVENTS } from "@/lib/portfolio-events";
 
 type ProjectData = {
   id: string;
@@ -73,13 +71,14 @@ const MAIN_PROJECTS: ProjectData[] = [
   "id": "guess-the-baller",
   "name": "Guess the Baller",
   "description":
-    "A football career-path guessing game where players identify footballers from their club and international career history.",
+    "A mobile-first football guessing game where players identify footballers from their club and international career history.",
   "highlights": [
     "Six modes: Casual, Timed, Streak, Daily Career, Local Head-to-Head, and Online Head-to-Head",
     "Secure accounts with persistent statistics, match history, custom profile photos, and global leaderboards",
     "Real-time private rooms with synchronized turns, deadlines, scoring, and sudden death",
     "Curated Wikidata career records and Wikipedia/Wikimedia images, processed to remove youth, reserve, and duplicate teams",
     "Server-authoritative game state, authentication, and database security through Supabase",
+    "Game rules and reconnection recovery tested with Vitest and Testing Library",
   ],
   "stack": ["Next.js", "React", "TypeScript", "Supabase", "Tailwind CSS", "Framer Motion"],
   "liveUrl": "https://ballers.prav1nos.me/",
@@ -88,13 +87,12 @@ const MAIN_PROJECTS: ProjectData[] = [
 }
 ,
   {
-    id: "portfolio",
-    name: "Portfolio",
+    id: "can-i-run-it",
+    name: "Can I Run It?",
     description:
-      "This terminal-inspired portfolio, built as a fast, responsive single-page site with an AI assistant that answers questions about my experience, projects, and interests.",
-    stack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Groq", "Vercel"],
-    github: "https://github.com/Pravinos/Portfolio",
-    liveUrl: "https://portfolio.prav1nos.me/",
+      "A locally run Windows app that detects your PC hardware and checks it against a game's minimum and recommended requirements. Compare frame rates where data is available and try different CPU or GPU models before upgrading.",
+    stack: ["Python", "FastAPI", "Jinja2", "SQLite", "Groq"],
+    github: "https://github.com/Pravinos/Can-I-Run-It",
     featured: false,
   },
 ];
@@ -161,13 +159,11 @@ function ProjectCard({
   index,
   featured = false,
   compact = false,
-  dimmed = false,
 }: {
   project: ProjectData;
   index: number;
   featured?: boolean;
   compact?: boolean;
-  dimmed?: boolean;
 }) {
   return (
     <motion.article
@@ -176,7 +172,7 @@ function ProjectCard({
       transition={{ duration: 0.4, delay: index * 0.1 }}
       viewport={{ once: true }}
       id={`project-${project.id}`}
-      className={`group w-full scroll-mt-28 rounded-lg border bg-surface2/90 transition-[border-color,transform,box-shadow,opacity] duration-200 hover:-translate-y-0.5 hover:border-accent/50 hover:shadow-[0_16px_44px_rgba(0,0,0,0.24)] ${dimmed ? "opacity-35" : "opacity-100"} ${
+      className={`group w-full scroll-mt-28 rounded-lg border bg-surface2/90 transition-[border-color,transform,box-shadow] duration-200 hover:-translate-y-0.5 hover:border-accent/50 hover:shadow-[0_16px_44px_rgba(0,0,0,0.24)] ${
         featured
           ? "border-accent/35 p-5 shadow-[0_0_24px_rgba(74,222,128,0.06)] sm:p-7"
           : "h-full border-border p-5"
@@ -286,31 +282,6 @@ function ProjectCard({
 }
 
 export default function Projects() {
-  const [selectedSkill, setSelectedSkill] = useState<string | null>(null);
-
-  useEffect(() => {
-    const handleFilter = (event: Event) => {
-      const skill = (event as CustomEvent<string>).detail;
-      setSelectedSkill(skill);
-      window.setTimeout(() => setSelectedSkill(null), 4500);
-    };
-
-    window.addEventListener(PORTFOLIO_EVENTS.filterProjects, handleFilter);
-    return () =>
-      window.removeEventListener(PORTFOLIO_EVENTS.filterProjects, handleFilter);
-  }, []);
-
-  const matchesSkill = (project: ProjectData) => {
-    if (!selectedSkill) return true;
-    const aliases: Record<string, string[]> = {
-      LLMs: ["Groq", "Ollama", "LM Studio"],
-      React: ["React", "Next.js"],
-      Python: ["Python", "FastAPI"],
-    };
-    const matches = aliases[selectedSkill] ?? [selectedSkill];
-    return project.stack.some((tech) => matches.includes(tech));
-  };
-
   return (
     <div className="section-shell">
       <div className="mx-auto max-w-5xl">
@@ -337,15 +308,6 @@ export default function Projects() {
           ))}
         </nav>
 
-        {selectedSkill && (
-          <div className="mt-6 flex items-center justify-between rounded border border-accent/25 bg-accent/5 px-4 py-2 font-mono text-sm text-muted">
-            <span>Highlighting projects using <strong className="text-accent">{selectedSkill}</strong></span>
-            <button type="button" onClick={() => setSelectedSkill(null)} className="text-accent hover:text-accent-bright">
-              clear
-            </button>
-          </div>
-        )}
-
         <div className="mx-auto mt-12 max-w-5xl">
           <div className="space-y-6">
             {FEATURED_PROJECTS.map((project, index) => (
@@ -354,14 +316,13 @@ export default function Projects() {
                 project={project}
                 index={index}
                 featured
-                dimmed={!matchesSkill(project)}
               />
             ))}
           </div>
 
           <div className="mt-6 grid grid-cols-1 gap-6 md:grid-cols-3">
             {GRID_PROJECTS.map((project, index) => (
-              <ProjectCard key={project.id} project={project} index={index + 1} dimmed={!matchesSkill(project)} />
+              <ProjectCard key={project.id} project={project} index={index + 1} />
             ))}
           </div>
         </div>

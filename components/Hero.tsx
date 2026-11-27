@@ -4,8 +4,6 @@ import { motion, useReducedMotion } from "framer-motion";
 import { useEffect, useState } from "react";
 import { ExternalLinkArrow } from "@/components/ExternalLinkArrow";
 import { trackEvent } from "@/lib/analytics";
-import { PORTFOLIO_EVENTS } from "@/lib/portfolio-events";
-import { scrollToSection } from "@/lib/scroll";
 
 const TITLES = [
   "Software Engineer",
@@ -17,6 +15,8 @@ const SKILLS = [
   "Python",
   "Java",
   "Spring Boot",
+  "Kotlin",
+  "Quarkus",
   "LLMs",
   "FastAPI",
   "React",
@@ -28,13 +28,6 @@ const SKILLS = [
 const TYPE_DELAY = 80;
 const DELETE_DELAY = 40;
 const PAUSE_DELAY = 2000;
-
-function exploreSkill(skill: string) {
-  window.dispatchEvent(
-    new CustomEvent(PORTFOLIO_EVENTS.filterProjects, { detail: skill }),
-  );
-  scrollToSection("projects");
-}
 
 export default function Hero() {
   const [displayText, setDisplayText] = useState("");
@@ -110,27 +103,23 @@ export default function Hero() {
           transition={{ duration: 0.5, delay: 0.6 }}
           className="mt-7 max-w-2xl font-sans text-base leading-relaxed text-muted sm:text-lg"
         >
-          Software engineer based in Thessaloniki, Greece. I build backend
-          systems, AI-powered developer tools, and full-stack applications,
-          mostly with Java, Python, Spring Boot, and React. Currently I&apos;m at
-          Deloitte&apos;s Engineering, AI &amp; Data team in Thessaloniki,
-          working full-time.
+          Software engineer based in Thessaloniki, Greece, working on
+          Deloitte&apos;s Engineering, AI &amp; Data team. I build backend services
+          for banking and insurance with Java, Spring Boot, Kotlin, and Quarkus,
+          and develop Python tools powered by self-hosted LLMs.
         </motion.p>
 
         <div className="mt-8 flex flex-wrap gap-2">
           {SKILLS.map((skill, index) => (
-            <motion.button
-              type="button"
+            <motion.span
               key={skill}
               initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.8 + index * 0.05, duration: 0.3 }}
-              className="terminal-interactive rounded-full border border-border bg-surface-elevated px-2.5 py-1 font-mono text-sm text-muted transition-colors duration-200 hover:border-accent hover:text-accent"
-              onClick={() => exploreSkill(skill)}
-              aria-label={`Show projects using ${skill}`}
+              className="rounded-full border border-border bg-surface-elevated px-2.5 py-1 font-mono text-sm text-muted transition-colors duration-200 hover:border-accent hover:text-accent"
             >
               {skill}
-            </motion.button>
+            </motion.span>
           ))}
         </div>
 

@@ -2,7 +2,7 @@ import { PERSONAL_CONTEXT } from "./personal-context";
 
 export const CV_CONTEXT = `
 == ABOUT ==
-Pravinos Thomas is a software engineer based in Thessaloniki, Greece, specializing in backend systems and AI/LLM applications. His work focuses on self-hosted LLM tooling for enterprise legacy modernization, translating monolithic COBOL systems into structured Java microservices, and delivering full-stack solutions with Python, Java, Spring Boot, and REST APIs. He works in Deloitte's Engineering, AI & Data department and resumed his role in August 2026 after completing mandatory Hellenic Army service. He is 26 years old.
+Pravinos Thomas is a software engineer based in Thessaloniki, Greece, specializing in backend systems and AI applications. At Deloitte's Engineering, AI & Data department, he builds banking and insurance services with Java, Spring Boot, Kotlin, and Quarkus, and develops Python tools using self-hosted LLMs for legacy modernization and code analysis. He also builds full-stack web applications with React, Next.js, and PostgreSQL. He resumed his Deloitte role in August 2026 after completing mandatory Hellenic Army service. He is 26 years old.
 
 Contact:
 - Email: tpravinos99@gmail.com
@@ -13,10 +13,10 @@ Contact:
 At a glance:
 - Degree: Integrated MEng, Electrical & Computer Engineering
 - University: Aristotle University of Thessaloniki (AUTH)
-- Stack: Java · Python · Spring Boot · Next.js · LLMs
+- Stack: Java · Spring Boot · Kotlin · Quarkus · Python · Next.js · LLMs
 
 Currently:
-- Back at Deloitte in Thessaloniki, Greece
+- Working at Deloitte in Thessaloniki and experimenting with personal projects
 
 == BIOGRAPHY ==
 Pravinos grew up in Alexandria, a small city in northern Greece, and moved to Thessaloniki at 18 to study Electrical and Computer Engineering at AUTH. Six years later he finished a thesis on nanosatellite fault detection, joined Deloitte, and built AI tools and backend systems. He is 26, based in Thessaloniki, and after completing military service he is back at Deloitte working in Greece.
@@ -37,14 +37,15 @@ GitHub: https://github.com/Pravinos/AcubeSat-ECSS-ST12-Service
 
 Deloitte - Software Engineer, Engineering, AI & Data Department
 Thessaloniki, Greece | Aug 2024 – present (paused Nov 2025 – Aug 2026 for mandatory military service)
+- Developed Kotlin and Quarkus backend features for a retail insurance platform, translating business requirements into implementation through specification-driven development.
 - Built and maintained Spring Boot microservices and REST APIs with pagination, caching, rate limiting, validation, and exception handling.
 - Contributed banking microservices for customer onboarding, personal-data management, Greek government KYC/identity verification, and email/SMS transaction and validation notifications.
 - Engineered a Python tool using self-hosted LLMs to translate large monolithic COBOL codebases into structured Java microservices; tested across 20+ real-world legacy projects.
-- Built an AI-powered Python legacy code analysis and documentation platform using self-hosted LLMs; adopted by 3+ enterprise clients across production legacy systems.
+- Built a Python platform with self-hosted LLMs to analyze legacy code and generate structured documentation for knowledge transfer and onboarding. It was adopted by 3+ enterprise clients.
 
 1st Infantry Division, Hellenic Army - Network & Systems Administrator, Information Systems Management Department
 Veria, Greece | Nov 2025 – Aug 2026 | Mandatory military service
-- Administered an Active Directory domain on Windows Server 2019 Enterprise across a secure network of approximately 150 client nodes.
+- Administered an Active Directory domain on Windows Server 2019 across a secure network of approximately 150 client machines.
 - Designed, developed, and deployed internal Python software and automation frameworks to streamline unit communications and remove manual operational bottlenecks.
 - Delivered 24/7 support for hardware, software, and network incidents under high-pressure conditions.
 - Trained military personnel on operating systems, specialized software, and security best practices.
@@ -91,7 +92,7 @@ Stack: Python, Streamlit, LM Studio, Ollama
 GitHub: https://github.com/Pravinos/DevTutor-AI
 
 Guess the Baller - Football Career-Path Guessing Game
-- Built a football career-path guessing game where players identify footballers from their club and international career history.
+- Built a mobile-first football guessing game where players identify footballers from their club and international career history.
 - Curated player data from Wikidata, with images from Wikipedia/Wikimedia.
 - Built a data-processing pipeline to review career records and remove youth, reserve, and duplicate teams.
 - Includes six modes: Casual, Timed, Streak, Daily Career, Local Head-to-Head, and Online Head-to-Head.
@@ -99,17 +100,18 @@ Guess the Baller - Football Career-Path Guessing Game
 - Provides global leaderboards for Daily, Timed, and Streak results.
 - Supports real-time private Head-to-Head rooms with synchronized turns, deadlines, scoring, and sudden death.
 - Uses Supabase for server-authoritative game state, authentication, and database security.
+- Tested game rules and reconnection recovery with Vitest and Testing Library.
 Stack: Next.js, React, TypeScript, Supabase, Tailwind CSS, Framer Motion
 Live: https://ballers.prav1nos.me
 Source code: Private repository
 
-Developer Portfolio
-- Built this responsive, terminal-inspired single-page portfolio with Next.js, React, TypeScript, and Tailwind CSS.
-- Includes a Groq-powered AI assistant that answers questions about Thomas's experience, projects, skills, and personal interests.
-- Includes consent-controlled analytics, keyboard navigation, accessible dialogs, and distributed chat rate limiting.
-Stack: Next.js, React, TypeScript, Tailwind CSS, Groq, Vercel
-Live: https://portfolio.prav1nos.me
-GitHub: https://github.com/Pravinos/Portfolio
+Can I Run It? - Windows PC Game Compatibility Checker
+- Runs locally on Windows and opens in a browser. Detects hardware and compares it with a game's minimum and recommended requirements.
+- Supports game searches by title or Steam store link, and CPU and GPU overrides to evaluate potential upgrades.
+- Shows measured or estimated FPS across graphics presets at 1080p, 1440p, and 4K where data is available.
+- Supports offline checks with bundled or cached data. With a Groq API key in online mode, it can explain compatibility results and suggest a starting graphics preset.
+Stack: Python, FastAPI, Jinja2, SQLite, Groq
+GitHub: https://github.com/Pravinos/Can-I-Run-It
 
 FireRiskMaps - Military Service Project
 Fire risk mapping tool built during military service for actual use in the office he served at. Visualises fire risk zones and data relevant to military operational planning. Built and deployed for real internal use.
@@ -149,13 +151,14 @@ GitHub: https://github.com/Pravinos/Computational-Intelligence
 - Python Programming Course - GreekLUG, May 2023
 
 == SKILLS ==
-Highlighted in hero: Python, Java, Spring Boot, LLMs, FastAPI, React, Next.js, TypeScript, C++
+Highlighted in hero: Python, Java, Spring Boot, Kotlin, Quarkus, LLMs, FastAPI, React, Next.js, TypeScript, C++
 Broader stack from experience and projects:
-Languages: Python, Java, JavaScript/TypeScript, C++, PHP
-Backend: Spring Boot, FastAPI, Laravel, REST APIs
+Languages: Java, Kotlin, Python, TypeScript/JavaScript, SQL, C++, PHP
+Backend: Spring Boot, Quarkus, FastAPI, Laravel, REST APIs
 Frontend: React, Next.js, React Native
-AI/ML: LLM Applications, Local AI Inference, Ollama, LM Studio, Prompt Engineering
+AI/ML: LLM applications, tool calling, self-hosted inference, Ollama, LM Studio, prompt engineering
 Databases: PostgreSQL, MySQL, Supabase
+Testing: pytest, Vitest, Testing Library
 Tools: Docker, Git, GitLab CI, Ansible, Google Cloud, Vercel, Render
 
 == EDUCATION ==
@@ -172,8 +175,8 @@ Aristotle University of Thessaloniki (AUTH) | Oct 2018 – Sep 2024 | Grade: 7.0
 
 == LANGUAGES ==
 - Greek: Native
-- English: Full professional proficiency
-- German: Limited working proficiency
+- English: Full professional proficiency (ECPE C2)
+- German: Limited working proficiency (Goethe B1)
 
 == PERSONALITY & WORKING STYLE ==
 - Passionate about building developer tools and AI-powered systems that solve real problems
@@ -197,7 +200,7 @@ RESPONSE FORMAT — always reply in clean, structured Markdown so the chat UI ca
 - Wrap technologies and tools in inline code (e.g. \`Spring Boot\`, \`Python\`, \`Next.js\`).
 - Use Markdown links when sharing URLs: [label](https://example.com).
 - Separate sections with a blank line. Keep answers concise unless the user asks for more detail.
-- When it helps the visitor continue exploring, end with one relevant internal link: [About](#about), [Education](#education), [Experience](#experience), [Projects](#projects), [Certifications](#certifications), [Contact](#contact), [Guess the Baller](#project-guess-the-baller), or [Vault](#project-vault). Never invent internal paths.
+- When it helps the visitor continue exploring, end with one relevant internal link: [About](#about), [Education](#education), [Experience](#experience), [Projects](#projects), [Certifications](#certifications), [Contact](#contact), [Guess the Baller](#project-guess-the-baller), [Vault](#project-vault), or [Can I Run It?](#project-can-i-run-it). Never invent internal paths.
 - Do not wrap the entire response in a code block. Do not use HTML tags. Do not use tables unless comparing several items side by side.
 `.trim();
 

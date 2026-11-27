@@ -16,11 +16,12 @@ const EXPERIENCES: ExperienceData[] = [
     startDate: "Aug 2024",
     endDate: "present",
     description:
-      "Building backend systems and AI/LLM applications, including Spring Boot microservices for banking and self-hosted LLM tooling for enterprise legacy modernization. Paused from November 2025 to August 2026 for mandatory military service.",
+      "Building banking and insurance backend services and self-hosted LLM tools for enterprise legacy modernization. Paused from November 2025 to August 2026 for mandatory military service.",
     bullets: [
+      "Developed Kotlin and Quarkus backend features for a retail insurance platform, turning business requirements into implementation through specification-driven development",
       "Built and maintained Spring Boot microservices and REST APIs with pagination, caching, rate limiting, validation, and exception handling",
       "Engineered a Python tool using self-hosted LLMs to translate monolithic COBOL codebases into structured Java microservices, tested across 20+ legacy projects",
-      "Built an AI-powered legacy analysis and documentation platform adopted by 3+ enterprise clients",
+      "Built a Python platform with self-hosted LLMs that analyzes legacy code and generates structured documentation for knowledge transfer and onboarding, adopted by 3+ enterprise clients",
       "Contributed banking services for onboarding, Greek government KYC/identity verification, personal-data management, and email/SMS notifications",
     ],
   },
@@ -34,7 +35,7 @@ const EXPERIENCES: ExperienceData[] = [
     description:
       "Served in the Information Systems Management department, administering secure infrastructure and developing internal software and automation.",
     bullets: [
-      "Administered an Active Directory domain on Windows Server 2019 Enterprise across a secure network of about 150 client nodes",
+      "Administered an Active Directory domain on Windows Server 2019 across a secure network of about 150 client machines",
       "Designed, developed, and deployed Python software and automation frameworks to streamline unit communications and operations",
       "Provided 24/7 hardware, software, and network support and trained personnel on systems, specialized software, and security practices",
     ],

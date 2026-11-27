@@ -10,7 +10,7 @@ const FACTS = [
     value: "Integrated MEng, Electrical & Computer Engineering",
   },
   { key: "university", value: "Aristotle University of Thessaloniki" },
-  { key: "stack", value: "Java · Python · Spring Boot · Next.js · LLMs" }
+  { key: "stack", value: "Java · Spring Boot · Kotlin · Quarkus · Python · Next.js · LLMs" },
 ] as const;
 
 const LANGUAGES = [
@@ -20,7 +20,7 @@ const LANGUAGES = [
 ] as const;
 
 const CURRENTLY = [
-  "back at Deloitte in Thessaloniki, Greece",
+  "At Deloitte in Thessaloniki and experimenting with personal projects",
 ] as const;
 
 export function About() {

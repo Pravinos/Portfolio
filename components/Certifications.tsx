@@ -93,7 +93,7 @@ export function Certifications() {
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.4, delay: index * 0.1 }}
               viewport={{ once: true }}
-              className="group relative overflow-hidden rounded-lg border border-border bg-surface2 p-5 transition-[border-color,transform,box-shadow] duration-200 hover:-translate-y-0.5 hover:border-blue/50 hover:shadow-[0_14px_36px_rgba(0,0,0,0.2)]"
+              className="group relative flex flex-col overflow-hidden rounded-lg border border-border bg-surface2 p-5 transition-[border-color,transform,box-shadow] duration-200 hover:-translate-y-0.5 hover:border-blue/50 hover:shadow-[0_14px_36px_rgba(0,0,0,0.2)]"
             >
               <div className="absolute inset-y-0 left-0 w-px bg-blue/70 opacity-50 transition-opacity group-hover:opacity-100" />
               <h3 className="font-sans text-lg font-medium text-text">
@@ -121,15 +121,17 @@ export function Certifications() {
               )}
 
               {cert.credentialUrl && (
-                <a
-                  href={cert.credentialUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="terminal-interactive mt-3 inline-flex items-center gap-1 font-mono text-sm text-accent transition-colors duration-200 hover:text-accent-bright"
-                >
-                  <ExternalLinkArrow />
-                  verify credential
-                </a>
+                <div className="mt-auto pt-3">
+                  <a
+                    href={cert.credentialUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="terminal-interactive inline-flex items-center gap-1 font-mono text-sm text-accent transition-colors duration-200 hover:text-accent-bright"
+                  >
+                    <ExternalLinkArrow />
+                    verify credential
+                  </a>
+                </div>
               )}
             </motion.article>
           ))}
